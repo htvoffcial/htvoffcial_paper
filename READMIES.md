@@ -1,28 +1,28 @@
 <!-- JSDELIVR_LINKS_START -->
 **ePub**
 ```markdown
-https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@862ea496bd010a22a809f308a1c8ba29c84a8b1d/README.epub
+https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@4e0abca86e4df1976c2e3bbb677e81c6ab4ea90a/README.epub
 ```
 
-[ePub](https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@862ea496bd010a22a809f308a1c8ba29c84a8b1d/README.epub)
+[ePub](https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@4e0abca86e4df1976c2e3bbb677e81c6ab4ea90a/README.epub)
 
 **PDF**
 ```markdown
-https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@862ea496bd010a22a809f308a1c8ba29c84a8b1d/README.pdf
+https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@4e0abca86e4df1976c2e3bbb677e81c6ab4ea90a/README.pdf
 ```
 
-[PDF](https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@862ea496bd010a22a809f308a1c8ba29c84a8b1d/README.pdf)
+[PDF](https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@4e0abca86e4df1976c2e3bbb677e81c6ab4ea90a/README.pdf)
 
 **LaTeX**
 ```markdown
-https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@862ea496bd010a22a809f308a1c8ba29c84a8b1d/README.tex
+https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@4e0abca86e4df1976c2e3bbb677e81c6ab4ea90a/README.tex
 ```
 
-[LaTeX](https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@862ea496bd010a22a809f308a1c8ba29c84a8b1d/README.tex)
+[LaTeX](https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@4e0abca86e4df1976c2e3bbb677e81c6ab4ea90a/README.tex)
 
 **MarkDown**
 ```markdown
-https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@862ea496bd010a22a809f308a1c8ba29c84a8b1d/README.md
+https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@4e0abca86e4df1976c2e3bbb677e81c6ab4ea90a/README.md
 ```
-[MarkDown](https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@862ea496bd010a22a809f308a1c8ba29c84a8b1d/README.md)
+[MarkDown](https://cdn.jsdelivr.net/gh/htvoffcial/htvoffcial_paper@4e0abca86e4df1976c2e3bbb677e81c6ab4ea90a/README.md)
 <!-- JSDELIVR_LINKS_END -->
